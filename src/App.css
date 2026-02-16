@@ -1,38 +1,147 @@
-.App {
-  text-align: center;
+body,
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    background-color: wheat;
+    padding: 1em;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.header ul {
+    list-style: none;
+    padding: 0;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.header li {
+    display: inline;
+    margin: 0 1em;
 }
 
-.App-link {
-  color: #61dafb;
+.header a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.home {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url(./assets/homebg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: black;
+    /* Assuming text needs to be white over image */
+}
+
+.home p {
+    font-size: larger;
+    font-weight: 500;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: justify;
+}
+
+.about {
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: wheat;
+}
+.about h2{
+    text-align: center;
+}
+.about p{
+    font-size: larger;
+    font-weight: 500;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: justify;
+}
+
+.about ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+.about li {
+    align-items: center;
+    margin: 30px;
+    font-weight: bold;
+}
+
+.contact {
+    padding: 2em;
+    text-align: center;
+    background-color: rgb(250, 206, 86);
+}
+
+/* Container for the whole form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 10px;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+}
+
+.contact-form label,
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    display: block; 
+    width: 100%; 
+    box-sizing: border-box;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px; /* Space between label and its input */
+    font-weight: bold;
+}
+
+/* This ensures inputs/textareas take up the full row */
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%; 
+    padding: 10px;
+    margin-bottom: 20px; /* Space before the next label starts */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Crucial: includes padding in the width */
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #555;
 }
