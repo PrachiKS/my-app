@@ -18,25 +18,27 @@ const Contact = () => {
 
     return (
 
-        <form className="contact-form" onSubmit={handleSubmit}>
-            <h2>Contact Us</h2>
-            <label> Name:
-                <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
-            </label>
+        <div className="contact" id="contact">
+            <form className="contact-form" onSubmit={handleSubmit}>
+                <h2>Contact Us</h2>
+                <label> Name:
+                    <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
+                </label>
 
-            <label>
-                Email:
-                <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} />
-            </label>
+                <label>
+                    Email:
+                    <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+                </label>
 
-            <label>
-                Message:
-                <textarea value={message} onChange={(e) => setMessage(e.target.value)} />
-            </label>
+                <label>
+                    Message:
+                    <textarea value={message} onChange={(e) => setMessage(e.target.value)} />
+                </label>
 
-            <button type="submit">Send</button>
+                <button type="submit">Send</button>
 
-        </form>
+            </form>
+        </div>
 
     );
 

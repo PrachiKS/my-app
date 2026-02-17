@@ -3,6 +3,7 @@ html {
     height: 100%;
     margin: 0;
     padding: 0;
+    scroll-behavior: smooth;
 }
 
 .header {
@@ -12,6 +13,9 @@ html {
     background-color: #333;
     background-color: wheat;
     padding: 1em;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .header ul {
@@ -92,6 +96,10 @@ html {
     padding: 2em;
     text-align: center;
     background-color: rgb(250, 206, 86);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 /* Container for the whole form */

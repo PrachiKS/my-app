@@ -9,17 +9,12 @@ import Contact from "./Components/Contact";
 function App(){
 
   return(
-    <React.Fragment>
-
+    <div>
       <Header />
-
       <Home />
-
       <About />
-
       <Contact />
-
-    </React.Fragment>
+    </div>
   );
 }
 
