@@ -1,12 +1,12 @@
 import React from 'react';
 
-const Header = () => {
+const Header = (props) => {
 
     return (
 
         <nav className="header">
 
-            <h1>TravelGo</h1>
+            <h1>{props.appName}</h1>
 
             <ul>
 
